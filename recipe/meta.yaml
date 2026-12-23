@@ -3,7 +3,7 @@
 
 package:
   name: r-lmtp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac50cd58aba37b68d0415ddbe191b2132f203c0dc0ba5d1cb1835675432c0802
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
